@@ -1,5 +1,5 @@
 // Cache-first service worker. Bump CACHE_VERSION on every deploy.
-const CACHE_VERSION = 'backrooms-v6';
+const CACHE_VERSION = 'backrooms-v7';
 const PRECACHE = [
   './',
   './index.html',
@@ -7,7 +7,7 @@ const PRECACHE = [
   './wall2.jpg', './wall2-n.jpg', './tex-floor.jpg', './tex-floor-n.jpg', './tex-ceil.jpg',
   './amb.ogg', './steps.ogg', './voices.ogg',
   './stalker.glb', './lurker.glb', './bottle-water.glb', './tex-paper.jpg', './amiri-arabic.woff2',
-  './entity-humanoid.glb',
+  './entity-humanoid.glb', './body.glb', './torch.glb',
   './prop-stackable-school-chair.glb', './prop-houseplant-set.glb', './prop-cardboard-box-stack.glb',
   './icon-192.png',
   './icon-512.png',
