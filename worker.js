@@ -1,5 +1,5 @@
 // Cache-first service worker. Bump CACHE_VERSION on every deploy.
-const CACHE_VERSION = 'backrooms-v10';
+const CACHE_VERSION = 'backrooms-v11';
 const PRECACHE = [
   './',
   './index.html',
