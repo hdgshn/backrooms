@@ -1,0 +1,19 @@
+{
+  "name": "الباك رومز — The Backrooms",
+  "short_name": "باك رومز",
+  "description": "لعبة رعب من منظور الشخص الأول في غرف الباك رومز الصفراء",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0a08",
+  "theme_color": "#c9b25b",
+  "dir": "rtl",
+  "lang": "ar",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
